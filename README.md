@@ -1,116 +1,130 @@
-
 <div align="center">
 
-# 🟢 MOHAN JADHAV
+<img src="matrix-banner.gif" width="100%" alt="Matrix digital rain banner with Mohan Jadhav" />
 
-### `Building Scalable Solutions`
+### `SOFTWARE ENGINEER  |  CLOUD & DEVOPS ENTHUSIAST`
 
-![Matrix](https://img.shields.io/badge/SYSTEM-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
-
-**Full Stack Developer | DevOps & Cloud Enthusiast**
-
-[Portfolio](https://mohan101k.github.io/Portfolio/) • [GitHub](https://github.com/mohan101k)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00E64D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://mohan101k.github.io/Portfolio/)
+[![GitHub](https://img.shields.io/badge/GITHUB-00E64D?style=for-the-badge&logo=github&logoColor=black)](https://github.com/mohan101k)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01 // ABOUT`
+
+I’m **Mohan Jadhav**, a 2026 Computer Science Engineering graduate from **NBN Sinhgad School of Engineering, Pune**. I enjoy building applications and learning how to deploy, monitor, and maintain reliable systems.
+
+My hands-on work spans **AWS, Linux, Docker, Nginx, Python, Java, Flutter, and monitoring tools**. I learn by building practical projects, troubleshooting issues, and documenting what I discover.
 
 ```bash
-> whoami
-Mohan Jadhav
-
-> role
-Computer Science Engineer | Developer
-
-> interests
-Software Development, Cloud & DevOps
-
-> mission
-Building scalable and reliable solutions.
+mohan@workspace:~$ cat focus.txt
+Cloud infrastructure | DevOps fundamentals
+Linux administration | Application development
+Monitoring & alerting | Automation
 ```
 
-- 🎓 B.E. Computer Engineering (2022–2026)
-- 🏫 NBN Sinhgad School of Engineering, Pune
-- 💼 Flutter Development Intern at Incubators Systems Pvt. Ltd.
-- 🚀 Interested in Cloud Computing, DevOps and Software Engineering.
+## `02 // TECH STACK`
 
-## 🛠️ Tech Stack
+| Area | Technologies |
+|---|---|
+| Languages | Java, C++, Python, Dart, JavaScript, SQL |
+| Cloud | AWS EC2, S3, IAM, VPC, ALB, Route 53 |
+| DevOps | Linux, Docker, Git, Nginx, Bash |
+| Monitoring | Prometheus, Grafana, Node Exporter, Alertmanager |
+| Development | Flutter, Flask, Firebase |
+| Databases | MySQL, PostgreSQL, MongoDB, SQLite, DynamoDB |
 
-**Languages**
+## `03 // SELECTED PROJECTS`
 
-![Java](https://img.shields.io/badge/Java-00ff41?style=flat&logo=openjdk&logoColor=black)
-![Python](https://img.shields.io/badge/Python-00ff41?style=flat&logo=python&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00ff41?style=flat&logo=cplusplus&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-00ff41?style=flat&logo=dart&logoColor=black)
+### `01. Monitoring & Alerting Stack`
+**Prometheus · Grafana · Node Exporter · Alertmanager**
 
-**Development**
+- Set up infrastructure metrics collection with Prometheus and Node Exporter.
+- Built Grafana dashboards to inspect system metrics.
+- Practised alert rules and alert routing.
 
-![Flutter](https://img.shields.io/badge/Flutter-00ff41?style=flat&logo=flutter&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-00ff41?style=flat&logo=angular&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-00ff41?style=flat&logo=firebase&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-00ff41?style=flat&logo=mysql&logoColor=black)
+[View repository](https://github.com/mohan101k/Monitoring-Alerting-Grafana-PagerDuty)
 
-**DevOps & Cloud**
+### `02. AWS Cloud Deployment`
+**AWS · EC2 · S3 · IAM · Docker · Nginx**
 
-![AWS](https://img.shields.io/badge/AWS-00ff41?style=flat&logo=amazonaws&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-00ff41?style=flat&logo=docker&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-00ff41?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-00ff41?style=flat&logo=git&logoColor=black)
+- Practised deploying a web application on an AWS EC2 instance.
+- Used IAM roles and S3 for cloud resource access and storage.
+- Configured Docker and Nginx as part of the deployment workflow.
 
-## 🚀 Featured Projects
+### `03. AWS Networking Lab`
+**VPC · Subnets · Internet Gateway · NAT Gateway · ALB**
 
-### 🌾 AgriMart – E-Commerce App
-Flutter-based agricultural products shopping application.
+- Created VPC networking with public and private subnets.
+- Practised routing, security groups, target groups, and load-balancer health checks.
 
-- Product listing and cart management.
-- Order placement.
-- Firebase Authentication and Firestore.
+### `04. AI Job Hunter – POC`
+**Python · Apify · AWS DynamoDB**
 
-### 🧠 Quiz App – MCQ System
-Interactive Flutter quiz application.
+- Built an initial job-data collection workflow using Apify.
+- Stored collected job data in DynamoDB.
+- Explored job filtering and matching as the next workflow steps.
 
-- Dynamic question navigation.
-- Countdown timer.
-- Instant score calculation.
-- Result evaluation.
+### `05. AgriMart – E-Commerce App`
+**Flutter · Dart · Firebase · Firestore**
 
-## 💼 Experience
+- Built an agricultural products shopping application.
+- Worked on product browsing, cart, checkout, and Firebase integration.
 
-**Flutter Developer Intern**
+### `06. Shiksha Track – Academic Monitoring`
+**Python · Flask · SQL**
 
-Incubators Systems Pvt. Ltd. | Jan–Mar 2025
+- Developed an academic monitoring application concept.
+- Worked on backend routes and relational database operations.
 
-- Developed Flutter applications integrated with Firebase.
-- Built AgriMart and MCQ Quiz applications.
-- Worked through the software development life cycle.
+### `07. LifeCompass – Java Desktop App`
+**Java · JavaFX · Maven · Firebase**
 
-## 📊 GitHub Statistics
+- Built a desktop application using JavaFX.
+- Practised UI development, application structure, and object-oriented programming.
+
+## `04 // EXPERIENCE`
+
+**Flutter Development Intern — Incubators Systems Pvt. Ltd.**  
+*January 2025 – March 2025*
+
+- Worked on Flutter application development.
+- Practised Firebase integration and mobile application workflows.
+- Built project experience through an agricultural e-commerce app and an MCQ quiz app.
+
+## `05 // EDUCATION`
+
+**B.E. Computer Science & Engineering**  
+NBN Sinhgad School of Engineering, Pune  
+Savitribai Phule Pune University · 2026
+
+## `06 // GITHUB ACTIVITY`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohan101k&show_icons=true&theme=chartreuse-dark&hide_border=true" width="48%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohan101k&show_icons=true&hide_border=true&bg_color=050b07&title_color=39ff70&icon_color=39ff70&text_color=d7ffe1" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohan101k&layout=compact&hide_border=true&bg_color=050b07&title_color=39ff70&text_color=d7ffe1" alt="Most used languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohan101k&layout=compact&theme=chartreuse-dark&hide_border=true" width="48%"/>
-
-<img src="https://streak-stats.demolab.com?user=mohan101k&theme=chartreuse-dark&hide_border=true" width="70%"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=mohan101k&theme=dark&hide_border=true&background=050b07&ring=39ff70&fire=39ff70&currStreakLabel=39ff70&sideLabels=d7ffe1&dates=8bbf98" alt="GitHub streak" />
 
 </div>
 
-## 🌐 Connect With Me
+## `07 // CONNECT`
 
-- 🌍 Portfolio: https://mohan101k.github.io/Portfolio/
-- 💻 GitHub: https://github.com/mohan101k
-
----
+- **Portfolio:** https://mohan101k.github.io/Portfolio/
+- **GitHub:** https://github.com/mohan101k
 
 <div align="center">
 
 ```text
-ACCESS GRANTED // KEEP BUILDING
+> LEARN
+> BUILD
+> DEPLOY
+> MONITOR
+> REPEAT_
 ```
 
-**⚡ Code • Learn • Build • Repeat**
+*Thanks for visiting. Always building, always learning.*
 
 </div>
